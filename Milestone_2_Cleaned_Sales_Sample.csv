@@ -1,0 +1,11 @@
+Date,Region,Product,Quantity,Unit Price,Revenue
+2026-10-01,North,Laptop,2,55000,110000
+2026-10-02,South,Phone,5,18000,90000
+2026-10-03,East,Tablet,3,22000,66000
+2026-10-04,West,Laptop,1,55000,55000
+2026-10-05,North,Phone,4,18000,72000
+2026-10-06,South,Tablet,2,22000,44000
+2026-10-07,East,Laptop,2,55000,110000
+2026-10-08,West,Phone,3,18000,54000
+2026-10-09,North,Tablet,4,22000,88000
+2026-10-10,South,Laptop,1,55000,55000
